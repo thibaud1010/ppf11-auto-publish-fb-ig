@@ -1980,7 +1980,8 @@
     "video:el:03-le-relais-memoire",
     "video:el:04-plongeon-zone-annoncee",
     "video:el:05-le-toro-des-couleurs",
-    "video:el:06-tour-des-partenaires"
+    "video:el:06-tour-des-partenaires",
+    "video:el:07-le-carre-magique"
   ],
   "ig:pl:exercise_videos": [
     "video:pl:01-intermittent-force",
@@ -2009,7 +2010,7 @@
     "fb:it": 3,
     "fb:pt": 3,
     "fb:nl": 3,
-    "fb:el": 3,
+    "fb:el": 4,
     "fb:pl": 3,
     "fb:es": 3,
     "ig:en": 3,

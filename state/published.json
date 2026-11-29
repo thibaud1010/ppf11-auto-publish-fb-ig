@@ -1,5 +1,4 @@
 {
-  "2026-10-31:fb:article:it": true,
   "2026-10-31:ig:morning:en": true,
   "2026-10-31:ig:morning:pt": true,
   "2026-10-31:ig:morning:de": true,
@@ -598,5 +597,6 @@
   "2026-11-29:fb:exercise:nl": true,
   "2026-11-29:fb:exercise:pl": true,
   "2026-11-29:fb:exercise:ru": true,
-  "2026-11-29:fb:exercise:tr": true
+  "2026-11-29:fb:exercise:tr": true,
+  "2026-11-29:reels:es": true
 }

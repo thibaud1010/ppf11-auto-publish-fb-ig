@@ -1852,7 +1852,8 @@
     "video:de:08-chaises-musicales",
     "video:de:09-couleurs-puis-porte",
     "video:de:10-le-cone-puis-le-but",
-    "video:de:11-slalom-et-morpion"
+    "video:de:11-slalom-et-morpion",
+    "video:de:12-une-couleur-un-rythme"
   ],
   "fb:de:exercise_videos": [
     "video:de:01-intermittent-force",
@@ -1892,7 +1893,8 @@
     "video:it:04-plongeon-zone-annoncee",
     "video:it:05-le-toro-des-couleurs",
     "video:it:06-tour-des-partenaires",
-    "video:it:07-le-carre-magique"
+    "video:it:07-le-carre-magique",
+    "video:it:08-chaises-musicales"
   ],
   "fb:it:exercise_videos": [
     "video:it:01-intermittent-force",
@@ -1910,7 +1912,8 @@
     "video:nl:04-plongeon-zone-annoncee",
     "video:nl:05-le-toro-des-couleurs",
     "video:nl:06-tour-des-partenaires",
-    "video:nl:07-le-carre-magique"
+    "video:nl:07-le-carre-magique",
+    "video:nl:08-chaises-musicales"
   ],
   "fb:nl:exercise_videos": [
     "video:nl:01-intermittent-force",
@@ -1928,7 +1931,8 @@
     "video:en:04-plongeon-zone-annoncee",
     "video:en:05-le-toro-des-couleurs",
     "video:en:06-tour-des-partenaires",
-    "video:en:07-le-carre-magique"
+    "video:en:07-le-carre-magique",
+    "video:en:08-chaises-musicales"
   ],
   "fb:en:exercise_videos": [
     "video:en:01-intermittent-force",
@@ -1946,7 +1950,8 @@
     "video:pt:04-plongeon-zone-annoncee",
     "video:pt:05-le-toro-des-couleurs",
     "video:pt:06-tour-des-partenaires",
-    "video:pt:07-le-carre-magique"
+    "video:pt:07-le-carre-magique",
+    "video:pt:08-chaises-musicales"
   ],
   "fb:pt:exercise_videos": [
     "video:pt:01-intermittent-force",
@@ -1963,7 +1968,8 @@
     "video:el:03-le-relais-memoire",
     "video:el:04-plongeon-zone-annoncee",
     "video:el:05-le-toro-des-couleurs",
-    "video:el:06-tour-des-partenaires"
+    "video:el:06-tour-des-partenaires",
+    "video:el:07-le-carre-magique"
   ],
   "fb:el:exercise_videos": [
     "video:el:01-intermittent-force",
@@ -1977,7 +1983,8 @@
     "video:pl:01-intermittent-force",
     "video:pl:02-5-parcours-avec-ballon",
     "video:pl:03-le-relais-memoire",
-    "video:pl:04-plongeon-zone-annoncee"
+    "video:pl:04-plongeon-zone-annoncee",
+    "video:pl:05-le-toro-des-couleurs"
   ],
   "fb:pl:exercise_videos": [
     "video:pl:01-intermittent-force",
@@ -1988,10 +1995,11 @@
   "ig:ru:exercise_videos": [
     "video:ru:01-intermittent-force",
     "video:ru:02-5-parcours-avec-ballon",
-    "video:ru:03-le-relais-memoire"
+    "video:ru:03-le-relais-memoire",
+    "video:ru:04-plongeon-zone-annoncee"
   ],
   "exercise_videos:count": {
-    "ig:ru": 3,
+    "ig:ru": 4,
     "fb:ru": 3,
     "fb:en": 3,
     "fb:de": 3,
@@ -2001,15 +2009,15 @@
     "fb:el": 3,
     "fb:pl": 3,
     "fb:es": 3,
-    "ig:en": 2,
-    "ig:de": 2,
-    "ig:it": 2,
-    "ig:pt": 2,
-    "ig:nl": 2,
-    "ig:el": 2,
-    "ig:pl": 2,
+    "ig:en": 3,
+    "ig:de": 3,
+    "ig:it": 3,
+    "ig:pt": 3,
+    "ig:nl": 3,
+    "ig:el": 3,
+    "ig:pl": 3,
     "ig:es": 2,
-    "ig:tr": 2,
+    "ig:tr": 3,
     "fb:tr": 2
   },
   "fb:ru:exercise_videos": [
@@ -2019,7 +2027,8 @@
   ],
   "ig:tr:exercise_videos": [
     "video:tr:01-intermittent-force",
-    "video:tr:02-5-parcours-avec-ballon"
+    "video:tr:02-5-parcours-avec-ballon",
+    "video:tr:03-le-relais-memoire"
   ],
   "fb:tr:exercise_videos": [
     "video:tr:01-intermittent-force",

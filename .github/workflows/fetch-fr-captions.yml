@@ -1,0 +1,28 @@
+name: Textos FR de los reels (leer de FB -> Supabase)
+
+# Solo lectura en Facebook: copia la descripcion original de cada reel FR
+# y la deja en Supabase (videos/reels/fr_captions.json). No publica ni hace commit.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/fetch-fr-captions.yml", "tools/fetch_fr_captions.py"]
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Leer textos
+        env:
+          TOKENS_JSON: ${{ secrets.TOKENS_JSON }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+        run: python tools/fetch_fr_captions.py

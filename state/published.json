@@ -1,14 +1,7 @@
 {
-  "2026-10-31:ig:morning:en": true,
-  "2026-10-31:ig:morning:pt": true,
-  "2026-10-31:ig:morning:it": true,
-  "2026-10-31:ig:morning:nl": true,
-  "2026-10-31:reels:en": true,
   "2026-10-31:reels:pt": true,
-  "2026-10-31:reels:de": true,
   "2026-10-31:reels:nl": true,
   "2026-10-31:reels:it": true,
-  "2026-10-31:ig:morning:es": true,
   "2026-10-31:reels:es": true,
   "2026-11-01:fb:article:en": true,
   "2026-11-01:ig:morning:de": true,
@@ -598,5 +591,12 @@
   "2026-11-30:ig:morning:el": true,
   "2026-11-30:ig:morning:pl": true,
   "2026-11-30:ig:morning:ru": true,
-  "2026-11-30:ig:morning:tr": true
+  "2026-11-30:ig:morning:tr": true,
+  "2026-11-30:reels:en": true,
+  "2026-11-30:reels:de": true,
+  "2026-11-30:reels:it": true,
+  "2026-11-30:reels:pt": true,
+  "2026-11-30:reels:nl": true,
+  "2026-11-30:reels:el": true,
+  "2026-11-30:reels:pl": true
 }

@@ -1886,7 +1886,8 @@
     "video:es:06-tour-des-partenaires",
     "video:es:07-le-carre-magique",
     "video:es:08-chaises-musicales",
-    "video:es:09-couleurs-puis-porte"
+    "video:es:09-couleurs-puis-porte",
+    "video:es:10-le-cone-puis-le-but"
   ],
   "fb:es:exercise_videos": [
     "video:es:01-intermittent-force",
@@ -2055,7 +2056,7 @@
     "ig:nl": 5,
     "ig:el": 5,
     "ig:pl": 5,
-    "ig:es": 4,
+    "ig:es": 5,
     "ig:tr": 5,
     "fb:tr": 4
   },

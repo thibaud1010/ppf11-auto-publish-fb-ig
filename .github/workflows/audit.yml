@@ -1,8 +1,8 @@
 name: Auditoria diaria de publicaciones (dia anterior)
 
 # Cada dia ~06:15 de Paris revisa lo publicado AYER en todos los idiomas (tools/audit_day.py,
-# SOLO LECTURA). Si hay problemas abre un aviso (Issue) asignado a thibaud1010 -> GitHub
-# lo manda por email. Si todo esta bien no avisa. El resumen queda en state/audit/<dia>.md.
+# SOLO LECTURA). Ya NO abre avisos (Issue) ni manda correos: el resumen diario se ve en la app
+# (tarea programada local 6:00 Paris). El resumen queda en state/audit/<dia>.md.
 # Lanzar a mano: Actions -> este workflow -> Run workflow (opcional: fecha YYYY-MM-DD).
 on:
   schedule:
@@ -45,9 +45,9 @@ jobs:
           D="${{ inputs.date }}"
           if [ "${{ github.event_name }}" = "push" ]; then D="$(tr -d '[:space:]' < .github/audit_request)"; fi
           if [ -n "$D" ]; then
-            python tools/audit_day.py --issue --date "$D"
+            python tools/audit_day.py --date "$D"
           else
-            python tools/audit_day.py --issue
+            python tools/audit_day.py
           fi
       - name: Guardar resumen
         if: always()

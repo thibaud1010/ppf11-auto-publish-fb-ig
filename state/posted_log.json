@@ -1894,7 +1894,8 @@
     "video:es:05-le-toro-des-couleurs",
     "video:es:06-tour-des-partenaires",
     "video:es:07-le-carre-magique",
-    "video:es:08-chaises-musicales"
+    "video:es:08-chaises-musicales",
+    "video:es:09-couleurs-puis-porte"
   ],
   "ig:it:exercise_videos": [
     "video:it:01-intermittent-force",
@@ -2037,7 +2038,7 @@
     "fb:nl": 5,
     "fb:el": 5,
     "fb:pl": 5,
-    "fb:es": 4,
+    "fb:es": 5,
     "ig:en": 4,
     "ig:de": 4,
     "ig:it": 4,

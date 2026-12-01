@@ -19,7 +19,6 @@
   "2026-11-01:ig:evening:it": true,
   "2026-11-01:ig:evening:de": true,
   "2026-11-01:reels:es": true,
-  "2026-11-01:fb:exercise:es": true,
   "2026-11-01:ig:evening:es": true,
   "2026-11-02:fb:article:de": true,
   "2026-11-02:ig:morning:nl": true,
@@ -598,5 +597,6 @@
   "2026-11-30:fb:exercise:pl": true,
   "2026-11-30:fb:exercise:ru": true,
   "2026-11-30:fb:exercise:tr": true,
-  "2026-11-30:reels:es": true
+  "2026-11-30:reels:es": true,
+  "2026-11-30:fb:exercise:es": true
 }

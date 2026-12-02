@@ -2,14 +2,16 @@
   "_comment": "IDs NO secretos. Los tokens van en config/secrets.json, en TOKENS_JSON o como variables de entorno FB_TOKEN_<LANG> / IG_TOKEN_<LANG>. Renombra los codigos de idioma a los tuyos.",
   "languages": {
     "es": {
-      "enabled": true,
-      "_comment_enabled": "REACTIVADO 2026-10-02 tras expirar la sancion de enlaces de IG (vencia 24/09). Publica con la CTA rotatoria nueva (sin 'gratis/regalamos') para no re-disparar la sancion. Antes estuvo PAUSADO 2026-08-31 -> 2026-10-02.",
+      "enabled": false,
+      "_comment_enabled": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa. Antes: REACTIVADO 2026-10-02 tras expirar la sancion de enlaces de IG (vencia 24/09). Publica con la CTA rotatoria nueva (sin 'gratis/regalamos') para no re-disparar la sancion. Antes estuvo PAUSADO 2026-08-31 -> 2026-10-02.",
       "facebook": { "page_id": "132757827561079" },
       "instagram": { "mode": "page", "ig_user_id": "17841413449517207" },
       "reels_variant": true,
       "_comment_reels_variant": "PRUEBA desde 2026-10-13: el reel de esta cuenta sale con rotulo en su idioma (src/reels_variant.py). Quitar el flag para volver al video original."
     },
     "en": {
+      "enabled": false,
+      "_comment_enabled": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "reels_fb_api": true,
       "_comment_reels_fb_api": "Camino B (2026-09-28): sube el reel a la Pagina FB como Reel puro (/video_reels) porque el crosspost nativo IG->FB esta bloqueado por la sancion de ads. es/fr/nl NO lo llevan.",
       "facebook": { "page_id": "1024504440752713" },
@@ -22,25 +24,35 @@
       "instagram": { "mode": "page", "ig_user_id": "17841404957099202" }
     },
     "de": {
+      "enabled": false,
+      "_comment_enabled": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "reels_fb_api": true,
       "facebook": { "page_id": "1054668431063584" },
       "instagram": { "mode": "login", "ig_user_id": "17841437469614547" }
     },
     "it": {
+      "enabled": false,
+      "_comment_enabled": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "reels_fb_api": true,
       "facebook": { "page_id": "1133160749871158" },
       "instagram": { "mode": "login", "ig_user_id": "17841441683493759" }
     },
     "pt": {
+      "enabled": false,
+      "_comment_enabled": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "reels_fb_api": true,
       "facebook": { "page_id": "1112223148630716" },
       "instagram": { "mode": "login", "ig_user_id": "17841439358213088" }
     },
     "nl": {
+      "enabled": false,
+      "_comment_enabled": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "facebook": { "page_id": "1009641588905073" },
       "instagram": { "mode": "page", "ig_user_id": "17841439245232249" }
     },
     "el": {
+      "enabled": false,
+      "_comment_enabled_pause": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "reels_fb_api": true,
       "_comment_reels_fb_api": "2026-11-23: el reel se sube DIRECTO a la Pagina FB (/video_reels), sin depender del crosspost nativo IG->FB.",
       "_comment_enabled": "NUEVO 2026-11-23 (griego, PPF11.gr / @ppf11.gr). ACTIVADO 2026-11-23 con los 50 videos de ejercicios (videos/el/) + textos en griego. Solo ejercicios animados y reels (sin articulos); enlaces a www.ppf11.com/el/.",
@@ -48,6 +60,8 @@
       "instagram": { "mode": "page", "ig_user_id": "17841461981617074" }
     },
     "pl": {
+      "enabled": false,
+      "_comment_enabled_pause": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "_comment_enabled": "NUEVO 2026-11-25 (polaco, PPF11.pl / @ppf11.pl). ACTIVADO 2026-11-25: 50 videos de ejercicios con musica (videos/pl/) + portada propia (videos/portadas/pl/, campo 'cover'); reels traducidos desde 2026-11-26. Sin articulos; enlaces a www.ppf11.com/pl/.",
       "ig_story": true,
       "_comment_ig_story": "2026-11-25: cada reel de IG (ejercicio y reel diario) se repite como Story (src/reels_publish.ig_story_after). Solo pl por ahora.",
@@ -56,6 +70,8 @@
       "instagram": { "mode": "page", "ig_user_id": "17841462763874857" }
     },
     "ru": {
+      "enabled": false,
+      "_comment_enabled_pause": "PAUSA GLOBAL 2026-12-02 por la usuaria: todos los idiomas en pausa.",
       "_comment_enabled": "NUEVO 2026-11-26 (ruso, PPF11.ru / @ppf11.ru). ACTIVADO 2026-11-26: SOLO los 50 videos de ejercicios con musica (videos/ru/) + portada propia (videos/portadas/ru/), 2 vueltas y se para (max_cycles). Sin reels ni articulos. Horario = default (Paris), como los demas. Enlaces a www.ppf11.com/ru/.",
       "max_cycles": 2,
       "ig_story": true,

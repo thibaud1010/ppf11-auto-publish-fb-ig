@@ -65,7 +65,8 @@
       "instagram": { "mode": "page", "ig_user_id": "17841447429322199" }
     },
     "tr": {
-      "_comment_enabled": "NUEVO 2026-11-27 (turco, PPF11.tr / @ppf11.tr). ACTIVADO 2026-11-27. SOLO los 50 videos de ejercicios con musica (videos/tr/) + portada propia (videos/portadas/tr/), 2 vueltas y se para (max_cycles). Sin reels ni articulos. Horario Europe/Istanbul 09:00/20:00 (para caer dentro de los disparos fijos de cron-job.org 06:50 y 17:50 UTC). Enlaces a www.ppf11.com/tr/.",
+      "enabled": false,
+      "_comment_enabled": "PAUSADO por la usuaria (2026-12-02): NO publicar nada en turco (FB e IG). Los scripts saltan los idiomas con enabled=false. Antes: NUEVO 2026-11-27 (turco, PPF11.tr / @ppf11.tr). ACTIVADO 2026-11-27. SOLO los 50 videos de ejercicios con musica (videos/tr/) + portada propia (videos/portadas/tr/), 2 vueltas y se para (max_cycles). Sin reels ni articulos. Horario Europe/Istanbul 09:00/20:00 (para caer dentro de los disparos fijos de cron-job.org 06:50 y 17:50 UTC). Enlaces a www.ppf11.com/tr/.",
       "max_cycles": 2,
       "ig_story": true,
       "_comment_ig_story": "Cada ejercicio publicado como Reel en IG se repite como Story (src/reels_publish.ig_story_after).",

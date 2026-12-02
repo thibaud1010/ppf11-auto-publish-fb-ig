@@ -1891,7 +1891,8 @@
     "video:es:07-le-carre-magique",
     "video:es:08-chaises-musicales",
     "video:es:09-couleurs-puis-porte",
-    "video:es:10-le-cone-puis-le-but"
+    "video:es:10-le-cone-puis-le-but",
+    "video:es:11-slalom-et-morpion"
   ],
   "fb:es:exercise_videos": [
     "video:es:01-intermittent-force",
@@ -2074,7 +2075,7 @@
     "ig:nl": 6,
     "ig:el": 6,
     "ig:pl": 6,
-    "ig:es": 5,
+    "ig:es": 6,
     "ig:tr": 5,
     "fb:tr": 5
   },

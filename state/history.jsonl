@@ -2921,3 +2921,17 @@
 {"ts": "2026-12-02T07:32:53Z", "platform": "ig", "lang": "ru", "type": "story", "status": "ok", "post_id": "18651361924046653"}
 {"ts": "2026-12-02T07:32:53Z", "platform": "ig", "lang": "ru", "type": "exercise", "title": "⚽ Упражнение на скорость", "url": "", "image_url": "video:ru:07-le-carre-magique", "status": "ok", "post_id": "18140293267732829"}
 {"ts": "2026-12-02T07:33:06Z", "platform": "ig", "lang": "tr", "type": "exercise", "status": "error", "error": "IG reel procesado ERROR: {\"id\":\"17936807793165555\",\"status_code\":\"ERROR\"}"}
+{"ts": "2026-12-02T11:51:33Z", "platform": "ig", "lang": "en", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "18098870861146658"}
+{"ts": "2026-12-02T11:51:42Z", "platform": "fb", "lang": "en", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "2372528280191123"}
+{"ts": "2026-12-02T11:52:14Z", "platform": "ig", "lang": "de", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "18073060763790296"}
+{"ts": "2026-12-02T11:52:23Z", "platform": "fb", "lang": "de", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "29243094208673280"}
+{"ts": "2026-12-02T11:52:56Z", "platform": "ig", "lang": "it", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "18392042953234001"}
+{"ts": "2026-12-02T11:53:10Z", "platform": "fb", "lang": "it", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "1604294775073130"}
+{"ts": "2026-12-02T11:53:48Z", "platform": "ig", "lang": "pt", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "18134231956855567"}
+{"ts": "2026-12-02T11:54:00Z", "platform": "fb", "lang": "pt", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "1178986278024138"}
+{"ts": "2026-12-02T11:54:35Z", "platform": "ig", "lang": "nl", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "17906282916375376"}
+{"ts": "2026-12-02T11:55:11Z", "platform": "ig", "lang": "el", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "18394668418227351"}
+{"ts": "2026-12-02T11:55:20Z", "platform": "fb", "lang": "el", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "2093760414669793"}
+{"ts": "2026-12-02T11:56:43Z", "platform": "ig", "lang": "pl", "type": "story", "status": "ok", "post_id": "18125050000742111"}
+{"ts": "2026-12-02T11:56:43Z", "platform": "ig", "lang": "pl", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "18113676352923826"}
+{"ts": "2026-12-02T11:56:53Z", "platform": "fb", "lang": "pl", "type": "reel", "reel_id": "1223253979765464", "status": "ok", "post_id": "1022620674221760"}
